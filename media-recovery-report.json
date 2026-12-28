@@ -1,0 +1,9 @@
+{
+  "restored": 507,
+  "total": 510,
+  "missing": {
+    "/wp-content/uploads/2008/12/radio.gif": "unexpected file type or size",
+    "/wp-content/uploads/2008/12/thomas.jpg": "<urlopen error timed out>",
+    "/wp-content/uploads/2008/12/zoomin.gif": "unexpected file type or size"
+  }
+}
